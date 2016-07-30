@@ -11,16 +11,16 @@ Our recommendation for this exercise is:
     1. Fork this repository.
     2. Checkout `kata-super-heroes` branch.
     3. Execute the application, explore it manually and make yourself familiar with the code.
-    4. Execute `MainActivityTest` and watch the only test it contains pass.
+    4. Execute `SuperHeroesActivityTest` and watch the only test it contains pass.
 
-  * To help you get started, these are some test cases for `MainActivity`:     
-    1. Setup mocked `SuperHeroesRepository` in `MainActivityTest` to return a list of some Super Heroes.
+  * To help you get started, these are some test cases for `SuperHeroesActivity`:     
+    1. Setup mocked `SuperHeroesRepository` in `SuperHeroesActivityTest` to return a list of some Super Heroes.
     2. Test that RecyclerView is listing the correct number of elements when `SuperHeroesRepository` returns a list of some Super Heroes.
     3. Test that each of this elements contains the correct Super Hero name.
 
 ## Considerations
 
-* If you get stuck, `Master` branch contains already solved tests for `MainActivity` and `SuperHeroDetailActivity`
+* If you get stuck, `Master` branch contains already solved tests for `SuperHeroesLoginActivity`, `SuperHeroesActivityTest` and `SuperHeroDetailActivity`
 
 * A [DaggerMockRule][daggermock] is an utility to let you create [Dagger 2][dagger2] modules dynamically. In this case we are using it to create a new `MainModule` in this testing scope. Instead of returning real objects, this new `MainModule` will returns the mock for `SuperHeroesRepository` defined in this test.
 
@@ -48,7 +48,7 @@ Our recommendation for this exercise is:
 
 If you've covered all the application functionality using UI tests try to continue with the following tasks:
 
-* Add a pull to refresh mechanism to ``MainActivity`` and test it.
+* Add a pull to refresh mechanism to ``SuperHeroesActivity`` and test it.
 * Modify ``SuperHeroDetailActivity`` to handle an error case where the name of the super hero used to start this activity does not exist and show a message if this happens.
 * Modify the project to handle connection errors and show a ``SnackBar`` to indicate something went wrong.
 * Modify ``SuperHeroesRepository`` test double to perform a ``Thread.sleep`` and use the custom idling resources you'll find in this repository to get your tests working.
