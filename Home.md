@@ -14,9 +14,13 @@ This repository contains an Android application to show Super Heroes information
 
 ![ApplicationScreencast][applicationScreencast]
 
-This Application is based on two Activities:
+This Application is based on three Activities:
 
-* ``MainActivity`` showing a list of super heroes with name, photo and a special badge if is part of the Avengers Team.
+* ``SuperHeroesLoginActivity`` showing a login form that enables access to the content
+
+![LoginActivityScreenhot][loginActivityScreenshot]
+
+* ``SuperHeroesActivity`` showing a list of super heroes with name, photo and a special badge if is part of the Avengers Team.
 
 ![MainActivityScreenhot][mainActivityScreenshot]
 
@@ -60,6 +64,7 @@ limitations under the License.
 [espresso]: https://google.github.io/android-testing-support-library/docs/
 [testDoubles]: http://www.martinfowler.com/bliki/TestDouble.html
 [applicationScreencast]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/ApplicationScreencast.gif
+[loginActivityScreenshot]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/MainActivityScreenshot.png
 [mainActivityScreenshot]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/MainActivityScreenshot.png
 [superHeroDetailActivityScreenshot]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/SuperHeroDetailActivityScreenshot.png
 [androidTestingDocumentation]: https://google.github.io/android-testing-support-library
