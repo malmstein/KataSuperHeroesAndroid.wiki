@@ -58,7 +58,6 @@ limitations under the License.
 
 [karumilogo]: https://cloud.githubusercontent.com/assets/858090/11626547/e5a1dc66-9ce3-11e5-908d-537e07e82090.png
 [espresso]: https://google.github.io/android-testing-support-library/docs/
-[dagger2]: http://google.github.io/dagger/
 [testDoubles]: http://www.martinfowler.com/bliki/TestDouble.html
 [applicationScreencast]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/ApplicationScreencast.gif
 [mainActivityScreenshot]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/MainActivityScreenshot.png
@@ -69,5 +68,5 @@ limitations under the License.
 [espressoCustomMatchers]: http://blog.xebia.com/android-custom-matchers-in-espresso/
 [findingUIViews]: http://www.adavis.info/2015/12/testing-tricks-2-finding-ui-views.html?utm_source=Android+Weekly&utm_campaign=9ed0cecaff-Android_Weekly_186&utm_medium=email&utm_term=0_4eb677ad19-9ed0cecaff-337845529
 [toolbarMatcher]: http://blog.sqisland.com/2015/05/espresso-match-toolbar-title.html
-[daggermock]: https://github.com/fabioCollini/DaggerMock
+
 
