@@ -16,3 +16,12 @@ Espresso handles concurrency when using `AsyncTasks`. If we are using a differen
     Espresso.unregisterIdlingResources(idlingResource);
   }
 ```
+
+## Modify your test 
+
+```java
+  @Test public void showsEmptyCaseIfThereAreNoSuperHeroes() {
+    onView(withId(R.id.recycler_view)).check(
+            matches(recyclerViewHasItemCount(12)));
+  }
+```
