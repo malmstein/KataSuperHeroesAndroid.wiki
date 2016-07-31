@@ -7,7 +7,8 @@ Espresso handles concurrency when using `AsyncTasks`. If we are using a differen
 ```java
   @Before
   public void registerIntentServiceIdlingResource() {
-    idlingResource = new RecyclerViewWithContentIdlingResource(activityRule.getActivity(), R.id.recycler_view, 12);
+    idlingResource = new RecyclerViewWithContentIdlingResource(activityRule.getActivity(), 
+R.id.recycler_view, 12);
     Espresso.registerIdlingResources(idlingResource);
   }
 
