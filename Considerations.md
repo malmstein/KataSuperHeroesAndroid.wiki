@@ -24,3 +24,4 @@
 
   * `ToolbarMatcher`: a matcher that returns true if a Toolbar with expected title is found.
   
+[daggermock]: https://github.com/fabioCollini/DaggerMock
