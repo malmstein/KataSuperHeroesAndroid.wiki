@@ -64,6 +64,7 @@ limitations under the License.
 
 [karumilogo]: https://cloud.githubusercontent.com/assets/858090/11626547/e5a1dc66-9ce3-11e5-908d-537e07e82090.png
 [espresso]: https://google.github.io/android-testing-support-library/docs/
+[dagger]: http://google.github.io/dagger/
 [testDoubles]: http://www.martinfowler.com/bliki/TestDouble.html
 [applicationScreencast]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/ApplicationScreencast.gif
 [loginActivityScreenshot]: https://github.com/malmstein/KataSuperHeroesAndroid/blob/master/art/login.png
